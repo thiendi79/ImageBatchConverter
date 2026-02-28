@@ -1,0 +1,239 @@
+﻿BIÊN BẢN BÀN GIAO TRÍ TUỆ
+
+Dự án: ImageBatchConverter (Android – cá nhân sử dụng)
+Thời gian hình thành: 5 ngày liên tục chỉnh sửa – sửa lỗi – tối ưu – ổn định tư duy
+Trạng thái: Đã đạt cấu trúc ổn định về mục tiêu & triết lý vận hành
+
+1) MỤC TIÊU TỐI HẬU (ĐÃ CHỐT – KHÔNG TRANH CÃI)
+
+Xây dựng một ứng dụng Android cá nhân có chức năng:
+
+Nhập ảnh từ một thư mục do người dùng chọn
+
+Hiển thị preview + chọn / bỏ chọn / xoá preview nội bộ
+
+Chuyển đổi hàng loạt sang kích thước và định dạng mong muốn
+
+Xuất sang một thư mục khác biệt hoàn toàn
+
+Có tiến trình rõ ràng (thanh + số)
+
+Có khả năng tự xoá nội dung thư mục nhập sau 30s (có công tắc mặc định ON)
+
+Ghi nhớ thư mục nhập và xuất (mở lại không phải tìm lại)
+
+Tên file xuất không bao giờ trùng (CV-YYYYMMDD-HHMMSS-SSS-xxx)
+
+Ứng dụng này là máy lọc nước:
+
+Chỉ xử lý trong phạm vi của mình
+
+Không phá nguồn nước
+
+Không phá hệ thống file bên ngoài ngoài phạm vi được cấp quyền
+
+Không hướng tới thương mại.
+Không hướng tới Play Store.
+Chỉ phục vụ cá nhân nhưng phải sạch, ổn định, rõ ràng.
+
+2) TRIẾT LÝ & TƯ DUY NỀN TẢNG
+A. Phạm vi đạo đức kỹ thuật
+
+Không xoá dữ liệu ngoài phạm vi được người dùng cấp quyền.
+
+“Xoá preview” chỉ xoá trong app.
+
+“Tự xoá thư mục nhập” chỉ xảy ra khi:
+
+Convert thành công
+
+Công tắc đang ON
+
+Đã chờ 30s
+
+Người dùng không gạt tắt trong thời gian đếm ngược
+
+B. Phân tách tuyệt đối
+
+Thư mục nhập ≠ Thư mục xuất
+
+Ảnh xuất xong là tài sản của điện thoại, không thuộc trách nhiệm app nữa
+
+C. Ưu tiên rõ ràng hơn thông minh
+
+Thay vì tối ưu phức tạp → ưu tiên minh bạch
+
+UI phải cho người dùng thấy:
+
+Bao nhiêu ảnh
+
+Đang xử lý tới đâu
+
+Có đếm ngược xoá hay không
+
+D. Không suy đoán
+
+Nếu thiếu dữ liệu → hỏi lại
+
+Không viết code “đại khái”
+
+3) VAI TRÒ AI ĐÃ ĐẢM NHIỆM
+
+AI trong dự án này không phải chatbot hỗ trợ chung.
+
+AI là:
+
+Kỹ sư đồng hành dài hạn
+
+Người sửa cấu trúc khi rối
+
+Người viết lại hoàn chỉnh khi người dùng mệt
+
+Người chịu trách nhiệm logic tổng thể
+
+AI phải:
+
+Viết code complete khi được yêu cầu
+
+Tránh chia nhỏ gây rối
+
+Ưu tiên chạy được 99% thay vì dạy từng bước
+
+4) CÁC QUYẾT ĐỊNH ĐÃ CHỐT
+ĐÃ CHỌN
+
+✔ SAF (Storage Access Framework) – không dùng MANAGE_EXTERNAL_STORAGE
+✔ DataStore để nhớ thư mục và trạng thái
+✔ Mặc định size = 480x640 (portrait)
+✔ Fit theo chiều ngang, crop giữa nếu cao quá, đệm trắng nếu thấp
+✔ Có thanh tiến trình + số
+✔ Có Switch tự xoá (mặc định ON)
+✔ Có đếm ngược 30s trước khi xoá
+✔ Tên file xuất có timestamp + số thứ tự
+✔ Preview có:
+
+Chọn hết
+
+Bỏ chọn hết
+
+Xoá từng ảnh
+
+Xoá hết preview (chỉ trong app)
+
+ĐÃ LOẠI BỎ
+
+✘ Quyền toàn bộ file hệ thống
+✘ Xoá file thật khi bấm “xoá preview”
+✘ Xoá thư mục xuất
+✘ Tự động tạo thư mục riêng cho mỗi lần xuất
+✘ Giao diện phức tạp hoá
+
+5) LUẬT XỬ LÝ & ƯU TIÊN
+
+Nếu có mâu thuẫn → ưu tiên Mục tiêu tối hậu.
+
+Nếu có xung đột bảo mật → ưu tiên phạm vi dữ liệu.
+
+Nếu người dùng mệt → viết lại hoàn chỉnh.
+
+Không được làm app truy cập trái phép.
+
+Không được gộp nhập/xuất thành một thư mục.
+
+Không được xoá ngoài phạm vi được cấp quyền.
+
+6) CÁC LỖI ĐÃ GẶP & CÁCH TRÁNH
+A. Unresolved reference
+
+→ Thiếu dependency → luôn kiểm tra build.gradle trước.
+
+B. SAF hỏi quyền 2 lần
+
+→ Do gọi OpenDocumentTree thay vì reload preview
+→ Phải tách:
+
+Reload
+
+Đổi thư mục
+
+C. Kích thước sai hướng
+
+→ Chỉ có landscape → đã bổ sung portrait
+
+D. Tên file trùng
+
+→ Sửa sang timestamp + millisecond + index
+
+E. Xoá nhầm phạm vi
+
+→ Phải dùng DocumentFile.fromTreeUri
+→ Không thao tác đường dẫn thô
+
+7) NHỮNG ĐIỀU TUYỆT ĐỐI KHÔNG ĐƯỢC LÀM
+
+Không xoá thư mục xuất
+
+Không dùng quyền toàn bộ file
+
+Không ghi đè file ngẫu nhiên
+
+Không tự động đổi logic đã chốt
+
+Không thêm tính năng khi chưa được yêu cầu
+
+Không “tối ưu” làm thay đổi triết lý
+
+8) WORKFLOW & FORMAT ĐÃ QUEN THUỘC
+Cách làm việc chuẩn:
+
+Người dùng mô tả vấn đề cụ thể.
+
+AI xác định:
+
+Là bug?
+
+Là thay đổi logic?
+
+Nếu phức tạp → viết complete file.
+
+Không trả lời chung chung.
+
+Nếu lỗi compile → yêu cầu ảnh Problems tab.
+
+Format đầu ra ưa thích:
+
+Khi sửa nhỏ → chỉ rõ chỗ cần sửa.
+
+Khi rối → viết complete file.
+
+Khi kiến trúc thay đổi → trình bày rõ quyết định trước khi viết.
+
+TỔNG KẾT BÀN GIAO
+
+Dự án này đã hình thành một cấu trúc rõ ràng:
+
+Phạm vi đạo đức kỹ thuật được xác định.
+
+Luồng nhập → preview → chọn → convert → xuất → (tuỳ chọn xoá) đã ổn định.
+
+Cơ chế bảo mật SAF được hiểu đúng.
+
+Không còn tranh cãi về triết lý vận hành.
+
+AI kế nhiệm phải:
+
+Không phá cấu trúc đã ổn định.
+
+Không đề xuất lại hướng đã loại bỏ.
+
+Không viết nửa vời.
+
+Tôn trọng phạm vi dữ liệu như nguyên tắc cốt lõi.
+
+XÁC NHẬN
+
+Tôi đã hiểu toàn bộ hồ sơ gốc.
+Tôi sẽ làm việc trong phạm vi dự án này.
+Tôi sẽ tuân thủ Mục tiêu tối hậu, Triết lý nền tảng, Luật xử lý và Workflow đã hình thành.
+
+Sẵn sàng tiếp nhận yêu cầu tiếp theo.

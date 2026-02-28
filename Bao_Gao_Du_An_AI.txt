@@ -1,0 +1,1071 @@
+﻿=== TỔNG QUAN DỰ ÁN ===
+Folder PATH listing for volume Windows 10_18
+Volume serial number is D26D-BFE2
+C:\USERS\DELL\ANDROIDSTUDIOPROJECTS\IMAGEBATCHCONVERTER
+³   .gitignore
+³   Bao_Gao_Du_An_AI.txt
+³   build.gradle.kts
+³   gradle.properties
+³   gradlew
+³   gradlew.bat
+³   local.properties
+³   settings.gradle.kts
+³   
+ÃÄÄÄ.gradle
+³   ³   config.properties
+³   ³   file-system.probe
+³   ³   
+³   ÃÄÄÄ9.1.0
+³   ³   ³   gc.properties
+³   ³   ³   
+³   ³   ÃÄÄÄchecksums
+³   ³   ³       checksums.lock
+³   ³   ³       
+³   ³   ÃÄÄÄexecutionHistory
+³   ³   ³       executionHistory.bin
+³   ³   ³       executionHistory.lock
+³   ³   ³       
+³   ³   ÃÄÄÄexpanded
+³   ³   ÃÄÄÄfileChanges
+³   ³   ³       last-build.bin
+³   ³   ³       
+³   ³   ÃÄÄÄfileHashes
+³   ³   ³       fileHashes.bin
+³   ³   ³       fileHashes.lock
+³   ³   ³       resourceHashesCache.bin
+³   ³   ³       
+³   ³   ÀÄÄÄvcsMetadata
+³   ÃÄÄÄbuildOutputCleanup
+³   ³       buildOutputCleanup.lock
+³   ³       cache.properties
+³   ³       outputFiles.bin
+³   ³       
+³   ÀÄÄÄvcs-1
+³           gc.properties
+³           
+ÃÄÄÄ.idea
+³   ³   .gitignore
+³   ³   AndroidProjectSystem.xml
+³   ³   compiler.xml
+³   ³   deploymentTargetSelector.xml
+³   ³   deviceManager.xml
+³   ³   gradle.xml
+³   ³   migrations.xml
+³   ³   misc.xml
+³   ³   runConfigurations.xml
+³   ³   workspace.xml
+³   ³   
+³   ÃÄÄÄcaches
+³   ³       deviceStreaming.xml
+³   ³       
+³   ÀÄÄÄinspectionProfiles
+³           Project_Default.xml
+³           
+ÃÄÄÄ.kotlin
+³   ÀÄÄÄsessions
+ÃÄÄÄapp
+³   ³   .gitignore
+³   ³   build.gradle.kts
+³   ³   proguard-rules.pro
+³   ³   
+³   ÃÄÄÄbuild
+³   ³   ÃÄÄÄgenerated
+³   ³   ³   ÃÄÄÄres
+³   ³   ³   ³   ÀÄÄÄpngs
+³   ³   ³   ³       ÀÄÄÄdebug
+³   ³   ³   ÀÄÄÄupdated_navigation_xml
+³   ³   ³       ÃÄÄÄdebug
+³   ³   ³       ÀÄÄÄdebugAndroidTest
+³   ³   ÃÄÄÄintermediates
+³   ³   ³   ÃÄÄÄaar_metadata_check
+³   ³   ³   ³   ÃÄÄÄdebug
+³   ³   ³   ³   ³   ÀÄÄÄcheckDebugAarMetadata
+³   ³   ³   ³   ÀÄÄÄdebugAndroidTest
+³   ³   ³   ³       ÀÄÄÄcheckDebugAndroidTestAarMetadata
+³   ³   ³   ÃÄÄÄandroid_res_source_set_path_map
+³   ³   ³   ³   ÃÄÄÄdebug
+³   ³   ³   ³   ³   ÀÄÄÄmapDebugSourceSetPaths
+³   ³   ³   ³   ³           file-map.txt
+³   ³   ³   ³   ³           
+³   ³   ³   ³   ÀÄÄÄdebugAndroidTest
+³   ³   ³   ³       ÀÄÄÄmapDebugAndroidTestSourceSetPaths
+³   ³   ³   ³               file-map.txt
+³   ³   ³   ³               
+³   ³   ³   ÃÄÄÄannotation_processor_list
+³   ³   ³   ³   ÃÄÄÄdebug
+³   ³   ³   ³   ³   ÀÄÄÄjavaPreCompileDebug
+³   ³   ³   ³   ³           annotationProcessors.json
+³   ³   ³   ³   ³           
+³   ³   ³   ³   ÃÄÄÄdebugAndroidTest
+³   ³   ³   ³   ³   ÀÄÄÄjavaPreCompileDebugAndroidTest
+³   ³   ³   ³   ³           annotationProcessors.json
+³   ³   ³   ³   ³           
+³   ³   ³   ³   ÀÄÄÄdebugUnitTest
+³   ³   ³   ³       ÀÄÄÄjavaPreCompileDebugUnitTest
+³   ³   ³   ³               annotationProcessors.json
+³   ³   ³   ³               
+³   ³   ³   ÃÄÄÄapk_ide_redirect_file
+³   ³   ³   ³   ÃÄÄÄdebug
+³   ³   ³   ³   ³   ÀÄÄÄcreateDebugApkListingFileRedirect
+³   ³   ³   ³   ³           redirect.txt
+³   ³   ³   ³   ³           
+³   ³   ³   ³   ÀÄÄÄdebugAndroidTest
+³   ³   ³   ³       ÀÄÄÄcreateDebugAndroidTestApkListingFileRedirect
+³   ³   ³   ³               redirect.txt
+³   ³   ³   ³               
+³   ³   ³   ÃÄÄÄapp_metadata
+³   ³   ³   ³   ÀÄÄÄdebug
+³   ³   ³   ³       ÀÄÄÄwriteDebugAppMetadata
+³   ³   ³   ³               app-metadata.properties
+³   ³   ³   ³               
+³   ³   ³   ÃÄÄÄassets
+³   ³   ³   ³   ÃÄÄÄdebug
+³   ³   ³   ³   ³   ÀÄÄÄmergeDebugAssets
+³   ³   ³   ³   ÀÄÄÄdebugAndroidTest
+³   ³   ³   ³       ÀÄÄÄmergeDebugAndroidTestAssets
+³   ³   ³   ÃÄÄÄbuilt_in_kotlinc
+³   ³   ³   ³   ÃÄÄÄdebug
+³   ³   ³   ³   ³   ÀÄÄÄcompileDebugKotlin
+³   ³   ³   ³   ³       ÀÄÄÄclasses
+³   ³   ³   ³   ³           ÃÄÄÄcom
+³   ³   ³   ³   ³           ³   ÀÄÄÄexample
+³   ³   ³   ³   ³           ³       ÀÄÄÄimagebatchconverter
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$1$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$pickInputFolder$1$1$1$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$pickInputFolder$1$1$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$pickInputFolder$1$1$2.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$pickOutputFolder$1$1$1$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$pickOutputFolder$1$1$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$reloadPreview$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$savePrefsSizeFormatAuto$1$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$savePrefsSizeFormatAuto$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$startConvert$1$deleted$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$startConvert$1$ok$1$1$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$startConvert$1$ok$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt$lambda$566260049$1$startConvert$1.class
+³   ³   ³   ³   ³           ³           ³   ComposableSingletons$MainActivityKt.class
+³   ³   ³   ³   ³           ³           ³   MainActivity.class
+³   ³   ³   ³   ³           ³           ³   MainActivityKt$convertBatch$2.class
+³   ³   ³   ³   ³           ³           ³   MainActivityKt$listImagesFromTree$2.class
+³   ³   ³   ³   ³           ³           ³   MainActivityKt.class
+³   ³   ³   ³   ³           ³           ³   
+³   ³   ³   ³   ³           ³           ÀÄÄÄui
+³   ³   ³   ³   ³           ³               ³   ComposableSingletons$PickerScreenKt.class
+³   ³   ³   ³   ³           ³               ³   PickerScreenKt$PickerScreen$1$8$1$2$1$1.class
+³   ³   ³   ³   ³           ³               ³   PickerScreenKt$PickerScreen$1$8$1$2$2$1$1$1.class
+³   ³   ³   ³   ³           ³               ³   PickerScreenKt$PickerScreen$1$8$1$2$2$1$2$1.class
+³   ³   ³   ³   ³           ³               ³   PickerScreenKt$PickerScreen$1$8$1$2$2.class
+³   ³   ³   ³   ³           ³               ³   PickerScreenKt$PickerScreen$lambda$16$lambda$15$lambda$14$$inlined$items$default$1.class
+³   ³   ³   ³   ³           ³               ³   PickerScreenKt$PickerScreen$lambda$16$lambda$15$lambda$14$$inlined$items$default$2.class
+³   ³   ³   ³   ³           ³               ³   PickerScreenKt$PickerScreen$lambda$16$lambda$15$lambda$14$$inlined$items$default$3.class
+³   ³   ³   ³   ³           ³               ³   PickerScreenKt$PickerScreen$lambda$16$lambda$15$lambda$14$$inlined$items$default$4.class
+³   ³   ³   ³   ³           ³               ³   PickerScreenKt$PickerScreen$lambda$16$lambda$15$lambda$14$$inlined$items$default$5.class
+³   ³   ³   ³   ³           ³               ³   PickerScreenKt.class
+³   ³   ³   ³   ³           ³               ³   
+³   ³   ³   ³   ³           ³               ÀÄÄÄtheme
+³   ³   ³   ³   ³           ³                       ColorKt.class
+³   ³   ³   ³   ³           ³                       ThemeKt.class
+³   ³   ³   ³   ³           ³                       TypeKt.class
+³   ³   ³   ³   ³           ³                       
+³   ³   ³   ³   ³           ÀÄÄÄMETA-INF
+³   ³   ³   ³   ³                   app.kotlin_module
+³   ³   ³   ³   ³                   
+³   ³   ³   ³   ÃÄÄÄdebugAndroidTest
+³   ³   ³   ³   ³   ÀÄÄÄcompileDebugAndroidTestKotlin
+³   ³   ³   ³   ³       ÀÄÄÄclasses
+³   ³   ³   ³   ³           ÃÄÄÄcom
+³   ³   ³   ³   ³           ³   ÀÄÄÄexample
+³   ³   ³   ³   ³           ³       ÀÄÄÄimagebatchconverter
+³   ³   ³   ³   ³           ³               ExampleInstrumentedTest.class
+³   ³   ³   ³   ³           ³               
+³   ³   ³   ³   ³           ÀÄÄÄMETA-INF
+³   ³   ³   ³   ³                   app.kotlin_module
+³   ³   ³   ³   ³                   
+³   ³   ³   ³   ÀÄÄÄdebugUnitTest
+³   ³   ³   ³       ÀÄÄÄcompileDebugUnitTestKotlin
+³   ³   ³   ³           ÀÄÄÄclasses
+³   ³   ³   ³               ÃÄÄÄcom
+³   ³   ³   ³               ³   ÀÄÄÄexample
+³   ³   ³   ³               ³       ÀÄÄÄimagebatchconverter
+³   ³   ³   ³               ³               ExampleUnitTest.class
+³   ³   ³   ³               ³               
+³   ³   ³   ³               ÀÄÄÄMETA-INF
+³   ³   ³   ³                       app.kotlin_module
+³   ³   ³   ³                       
+³   ³   ³   ÃÄÄÄcompatible_screen_manifest
+³   ³   ³   ³   ÀÄÄÄdebug
+³   ³   ³   ³       ÀÄÄÄcreateDebugCompatibleScreenManifests
+³   ³   ³   ³               output-metadata.json
+³   ³   ³   ³               
+³   ³   ³   ÃÄÄÄcompiled_navigation_res
+³   ³   ³   ³   ÃÄÄÄdebug
+
+=== DANH SÁCH FILE KT & JAVA ===
+
+--- FILE: \app\src\androidTest\java\com\example\imagebatchconverter\ExampleInstrumentedTest.kt ---
+package com.example.imagebatchconverter
+
+import androidx.test.platform.app.InstrumentationRegistry
+import androidx.test.ext.junit.runners.AndroidJUnit4
+
+import org.junit.Test
+import org.junit.runner.RunWith
+
+import org.junit.Assert.*
+
+/**
+ * Instrumented test, which will execute on an Android device.
+ *
+ * See [testing documentation](http://d.android.com/tools/testing).
+ */
+@RunWith(AndroidJUnit4::class)
+class ExampleInstrumentedTest {
+    @Test
+    fun useAppContext() {
+        // Context of the app under test.
+        val appContext = InstrumentationRegistry.getInstrumentation().targetContext
+        assertEquals("com.example.imagebatchconverter", appContext.packageName)
+    }
+}
+
+--- FILE: \app\src\main\java\com\example\imagebatchconverter\ui\theme\Color.kt ---
+package com.example.imagebatchconverter.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val Purple80 = Color(0xFFD0BCFF)
+val PurpleGrey80 = Color(0xFFCCC2DC)
+val Pink80 = Color(0xFFEFB8C8)
+
+val Purple40 = Color(0xFF6650a4)
+val PurpleGrey40 = Color(0xFF625b71)
+val Pink40 = Color(0xFF7D5260)
+
+--- FILE: \app\src\main\java\com\example\imagebatchconverter\ui\theme\Theme.kt ---
+package com.example.imagebatchconverter.ui.theme
+
+import android.app.Activity
+import android.os.Build
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.dynamicDarkColorScheme
+import androidx.compose.material3.dynamicLightColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.platform.LocalContext
+
+private val DarkColorScheme = darkColorScheme(
+    primary = Purple80,
+    secondary = PurpleGrey80,
+    tertiary = Pink80
+)
+
+private val LightColorScheme = lightColorScheme(
+    primary = Purple40,
+    secondary = PurpleGrey40,
+    tertiary = Pink40
+
+    /* Other default colors to override
+    background = Color(0xFFFFFBFE),
+    surface = Color(0xFFFFFBFE),
+    onPrimary = Color.White,
+    onSecondary = Color.White,
+    onTertiary = Color.White,
+    onBackground = Color(0xFF1C1B1F),
+    onSurface = Color(0xFF1C1B1F),
+    */
+)
+
+@Composable
+fun ImageBatchConverterTheme(
+    darkTheme: Boolean = isSystemInDarkTheme(),
+    // Dynamic color is available on Android 12+
+    dynamicColor: Boolean = true,
+    content: @Composable () -> Unit
+) {
+    val colorScheme = when {
+        dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
+            val context = LocalContext.current
+            if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
+        }
+
+        darkTheme -> DarkColorScheme
+        else -> LightColorScheme
+    }
+
+    MaterialTheme(
+        colorScheme = colorScheme,
+        typography = Typography,
+        content = content
+    )
+}
+
+--- FILE: \app\src\main\java\com\example\imagebatchconverter\ui\theme\Type.kt ---
+package com.example.imagebatchconverter.ui.theme
+
+import androidx.compose.material3.Typography
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.sp
+
+// Set of Material typography styles to start with
+val Typography = Typography(
+    bodyLarge = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Normal,
+        fontSize = 16.sp,
+        lineHeight = 24.sp,
+        letterSpacing = 0.5.sp
+    )
+    /* Other default text styles to override
+    titleLarge = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Normal,
+        fontSize = 22.sp,
+        lineHeight = 28.sp,
+        letterSpacing = 0.sp
+    ),
+    labelSmall = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Medium,
+        fontSize = 11.sp,
+        lineHeight = 16.sp,
+        letterSpacing = 0.5.sp
+    )
+    */
+)
+
+--- FILE: \app\src\main\java\com\example\imagebatchconverter\ui\PickerScreen.kt ---
+package com.example.imagebatchconverter.ui
+
+import android.net.Uri
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.unit.dp
+import coil.compose.AsyncImage
+
+@Composable
+fun PickerScreen(
+    // INPUT
+    inputLabel: String,
+    onReloadInput: () -> Unit,
+    onPickInputFolder: () -> Unit,
+    onClearPreview: () -> Unit,
+
+    // preview data
+    allUris: List<Uri>,
+    selectedUris: Set<Uri>,
+    onToggleSelect: (Uri) -> Unit,
+    onRemoveOne: (Uri) -> Unit,
+    onSelectAll: () -> Unit,
+    onDeselectAll: () -> Unit,
+
+    // size+format
+    sizeLabel: String,
+    onPickSize: () -> Unit,
+    formatLabel: String,
+    onToggleFormat: () -> Unit,
+
+    // OUTPUT
+    outputLabel: String,
+    onPickOutputFolder: () -> Unit,
+
+    // convert
+    onConvert: () -> Unit,
+    isConverting: Boolean,
+    progressCur: Int,
+    progressTotal: Int,
+    statusText: String,
+
+    // auto delete
+    autoDeleteInputOnSuccess: Boolean,
+    onToggleAutoDelete: (Boolean) -> Unit,
+    deleteCountdown: Int,
+    deleteJobRunning: Boolean
+) {
+    Column(modifier = Modifier.fillMaxSize().padding(12.dp)) {
+
+        // ===== INPUT ROW: reload (no passport) + change folder (passport) =====
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            OutlinedButton(
+                onClick = onReloadInput,
+                modifier = Modifier.weight(1f)
+            ) { Text(inputLabel) }
+
+            OutlinedButton(onClick = onPickInputFolder) { Text("Äá»•i") }
+
+            OutlinedButton(onClick = onClearPreview) { Text("XoÃ¡ preview") }
+        }
+
+        Spacer(Modifier.height(8.dp))
+
+        // ===== SELECT ALL / DESELECT ALL =====
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            OutlinedButton(
+                onClick = onSelectAll,
+                enabled = allUris.isNotEmpty(),
+                modifier = Modifier.weight(1f)
+            ) { Text("Chá»n háº¿t") }
+
+            OutlinedButton(
+                onClick = onDeselectAll,
+                enabled = allUris.isNotEmpty(),
+                modifier = Modifier.weight(1f)
+            ) { Text("Bá» chá»n háº¿t") }
+        }
+
+        Spacer(Modifier.height(8.dp))
+        Text("ÄÃ£ chá»n: ${selectedUris.size} / ${allUris.size}")
+
+        Spacer(Modifier.height(8.dp))
+
+        // ===== SWITCH AUTO DELETE =====
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text("Tá»± xoÃ¡ thÆ° má»¥c nháº­p (30s)")
+            Switch(
+                checked = autoDeleteInputOnSuccess,
+                onCheckedChange = onToggleAutoDelete
+            )
+        }
+
+        if (deleteJobRunning) {
+            Spacer(Modifier.height(6.dp))
+            Text("Äang Ä‘áº¿m ngÆ°á»£c: ${deleteCountdown}s")
+        }
+
+        Spacer(Modifier.height(10.dp))
+
+        // ===== SIZE + FORMAT =====
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            OutlinedButton(
+                onClick = onPickSize,
+                modifier = Modifier.weight(1f)
+            ) { Text("Size: $sizeLabel") }
+
+            OutlinedButton(
+                onClick = onToggleFormat,
+                modifier = Modifier.weight(1f)
+            ) { Text("Format: $formatLabel") }
+        }
+
+        Spacer(Modifier.height(10.dp))
+
+        // ===== OUTPUT =====
+        OutlinedButton(
+            onClick = onPickOutputFolder,
+            modifier = Modifier.fillMaxWidth()
+        ) { Text(outputLabel) }
+
+        Spacer(Modifier.height(10.dp))
+
+        // ===== CONVERT BUTTON =====
+        Button(
+            onClick = onConvert,
+            enabled = !isConverting && selectedUris.isNotEmpty(),
+            modifier = Modifier.fillMaxWidth()
+        ) { Text("Chuyá»ƒn Ä‘á»•i (Convert)") }
+
+        Spacer(Modifier.height(8.dp))
+
+        // ===== PROGRESS =====
+        if (isConverting) {
+            val p = if (progressTotal <= 0) 0f else (progressCur.toFloat() / progressTotal.toFloat())
+            LinearProgressIndicator(progress = { p }, modifier = Modifier.fillMaxWidth())
+            Spacer(Modifier.height(6.dp))
+            Text("Tiáº¿n trÃ¬nh: $progressCur / $progressTotal")
+        }
+
+        if (statusText.isNotBlank()) {
+            Spacer(Modifier.height(6.dp))
+            Text(statusText)
+        }
+
+        Spacer(Modifier.height(10.dp))
+
+        // ===== PREVIEW GRID =====
+        if (allUris.isEmpty()) {
+            Text("Preview trá»‘ng. HÃ£y báº¥m â€œNháº­p: â€¦ (Táº£i láº¡i)â€ hoáº·c â€œÄá»•iâ€ Ä‘á»ƒ chá»n thÆ° má»¥c.")
+            return
+        }
+
+        LazyVerticalGrid(
+            columns = GridCells.Fixed(3),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            modifier = Modifier.fillMaxSize()
+        ) {
+            items(allUris, key = { it.toString() }) { uri ->
+                val selected = selectedUris.contains(uri)
+
+                Card(
+                    modifier = Modifier
+                        .aspectRatio(1f)
+                        .clickable { onToggleSelect(uri) },
+                    shape = RoundedCornerShape(12.dp),
+                    border = if (selected) BorderStroke(2.dp, MaterialTheme.colorScheme.primary) else null
+                ) {
+                    Box(Modifier.fillMaxSize()) {
+                        AsyncImage(
+                            model = uri,
+                            contentDescription = null,
+                            modifier = Modifier.fillMaxSize()
+                        )
+
+                        // Remove one from preview (only in app)
+                        AssistChip(
+                            onClick = { onRemoveOne(uri) },
+                            label = { Text("X") },
+                            modifier = Modifier.align(Alignment.TopEnd).padding(6.dp)
+                        )
+
+                        if (selected) {
+                            AssistChip(
+                                onClick = { /* no-op */ },
+                                label = { Text("âœ“") },
+                                modifier = Modifier.align(Alignment.BottomEnd).padding(6.dp)
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+--- FILE: \app\src\main\java\com\example\imagebatchconverter\MainActivity.kt ---
+package com.example.imagebatchconverter
+
+import android.content.Context
+import android.content.Intent
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.Canvas
+import android.graphics.Color
+import android.net.Uri
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.compose.setContent
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.*
+import androidx.compose.ui.platform.LocalContext
+import androidx.documentfile.provider.DocumentFile
+import androidx.datastore.preferences.core.booleanPreferencesKey
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.intPreferencesKey
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.preferencesDataStore
+import com.example.imagebatchconverter.ui.PickerScreen
+import com.example.imagebatchconverter.ui.theme.ImageBatchConverterTheme
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+private val Context.dataStore by preferencesDataStore(name = "ibc_prefs")
+
+private val KEY_INPUT_URI = stringPreferencesKey("input_uri")
+private val KEY_OUTPUT_URI = stringPreferencesKey("output_uri")
+private val KEY_SIZE_INDEX = intPreferencesKey("size_index")
+private val KEY_FORMAT_PNG = booleanPreferencesKey("format_png")
+private val KEY_AUTO_DELETE = booleanPreferencesKey("auto_delete")
+
+class MainActivity : ComponentActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        setContent {
+            ImageBatchConverterTheme {
+                val ctx = LocalContext.current
+                val scope = rememberCoroutineScope()
+
+                // ====== STATE ======
+                var inputTreeUri by remember { mutableStateOf<Uri?>(null) }
+                var outputTreeUri by remember { mutableStateOf<Uri?>(null) }
+
+                var allUris by remember { mutableStateOf<List<Uri>>(emptyList()) }          // preview list
+                var selectedUris by remember { mutableStateOf<Set<Uri>>(emptySet()) }       // selected for convert
+
+                // size list: include portrait + landscape
+                val sizes = remember {
+                    listOf(
+                        480 to 640,   // âœ… default (portrait)
+                        320 to 240,
+                        640 to 480,
+                        960 to 720,
+                        1440 to 1080,
+                        720 to 960,
+                        1080 to 1440
+                    )
+                }
+
+                var sizeIndex by remember { mutableIntStateOf(0) }     // âœ… default = 480x640
+                var formatPng by remember { mutableStateOf(false) }     // default JPG
+                var autoDelete by remember { mutableStateOf(true) }     // âœ… default ON
+
+                var isConverting by remember { mutableStateOf(false) }
+                var progressCur by remember { mutableIntStateOf(0) }
+                var progressTotal by remember { mutableIntStateOf(0) }
+                var statusText by remember { mutableStateOf("") }
+
+                var deleteCountdown by remember { mutableIntStateOf(0) }
+                var deleteJobRunning by remember { mutableStateOf(false) }
+
+                // ====== LOAD PREFS ONCE ======
+                LaunchedEffect(Unit) {
+                    val prefs = ctx.dataStore.data.first()
+                    inputTreeUri = prefs[KEY_INPUT_URI]?.let { Uri.parse(it) }
+                    outputTreeUri = prefs[KEY_OUTPUT_URI]?.let { Uri.parse(it) }
+                    sizeIndex = prefs[KEY_SIZE_INDEX] ?: 0
+                    formatPng = prefs[KEY_FORMAT_PNG] ?: false
+                    autoDelete = prefs[KEY_AUTO_DELETE] ?: true
+
+                    // auto load preview from remembered folder (NO picker)
+                    inputTreeUri?.let { uri ->
+                        if (hasPersistedPermission(ctx, uri, wantWrite = true)) {
+                            val list = listImagesFromTree(ctx, uri)
+                            allUris = list
+                            selectedUris = list.toSet()
+                            statusText = if (list.isEmpty()) "ThÆ° má»¥c nháº­p rá»—ng." else "ÄÃ£ táº£i ${list.size} áº£nh."
+                        } else {
+                            statusText = "Máº¥t quyá»n thÆ° má»¥c nháº­p. Báº¥m Äá»•i Ä‘á»ƒ cáº¥p láº¡i."
+                        }
+                    }
+                }
+
+                // ====== PICKERS ======
+                val pickInputFolder = rememberLauncherForActivityResult(
+                    contract = ActivityResultContracts.OpenDocumentTree()
+                ) { uri ->
+                    if (uri != null) {
+                        persistTreePermission(ctx, uri, readWrite = true)
+                        inputTreeUri = uri
+                        scope.launch {
+                            ctx.dataStore.edit { it[KEY_INPUT_URI] = uri.toString() }
+                        }
+                        scope.launch {
+                            val list = listImagesFromTree(ctx, uri)
+                            allUris = list
+                            selectedUris = list.toSet()
+                            statusText = if (list.isEmpty()) "ThÆ° má»¥c nháº­p rá»—ng." else "ÄÃ£ táº£i ${list.size} áº£nh."
+                        }
+                    }
+                }
+
+                val pickOutputFolder = rememberLauncherForActivityResult(
+                    contract = ActivityResultContracts.OpenDocumentTree()
+                ) { uri ->
+                    if (uri != null) {
+                        persistTreePermission(ctx, uri, readWrite = true)
+                        outputTreeUri = uri
+                        scope.launch {
+                            ctx.dataStore.edit { it[KEY_OUTPUT_URI] = uri.toString() }
+                        }
+                        statusText = "ÄÃ£ chá»n thÆ° má»¥c xuáº¥t."
+                    }
+                }
+
+                fun inputLabel(): String {
+                    return if (inputTreeUri == null) "Nháº­p: ChÆ°a chá»n thÆ° má»¥c"
+                    else "Nháº­p: ÄÃ£ chá»n (Táº£i láº¡i)"
+                }
+
+                fun outputLabel(): String {
+                    return if (outputTreeUri == null) "Xuáº¥t: ChÆ°a chá»n thÆ° má»¥c"
+                    else "Xuáº¥t: ÄÃ£ chá»n"
+                }
+
+                fun reloadPreview() {
+                    val uri = inputTreeUri
+                    if (uri == null) {
+                        statusText = "ChÆ°a chá»n thÆ° má»¥c nháº­p."
+                        return
+                    }
+                    if (!hasPersistedPermission(ctx, uri, wantWrite = true)) {
+                        statusText = "Máº¥t quyá»n thÆ° má»¥c nháº­p. Báº¥m Äá»•i Ä‘á»ƒ cáº¥p láº¡i."
+                        return
+                    }
+                    scope.launch {
+                        val list = listImagesFromTree(ctx, uri)
+                        allUris = list
+                        selectedUris = list.toSet()
+                        statusText = if (list.isEmpty()) "ThÆ° má»¥c nháº­p rá»—ng." else "ÄÃ£ táº£i ${list.size} áº£nh."
+                    }
+                }
+
+                fun clearPreviewOnlyInApp() {
+                    allUris = emptyList()
+                    selectedUris = emptySet()
+                    statusText = "ÄÃ£ xoÃ¡ háº¿t preview (chá»‰ trong app)."
+                }
+
+                fun toggleSelect(uri: Uri) {
+                    selectedUris = if (selectedUris.contains(uri)) selectedUris - uri else selectedUris + uri
+                }
+
+                fun removeOneFromPreview(uri: Uri) {
+                    allUris = allUris.filter { it != uri }
+                    selectedUris = selectedUris - uri
+                }
+
+                fun selectAll() {
+                    selectedUris = allUris.toSet()
+                }
+
+                fun deselectAll() {
+                    selectedUris = emptySet()
+                }
+
+                fun currentSizeLabel(): String {
+                    val (w, h) = sizes[sizeIndex.coerceIn(0, sizes.lastIndex)]
+                    return "${w}x${h}"
+                }
+
+                fun currentFormatLabel(): String = if (formatPng) "PNG" else "JPG"
+
+                fun savePrefsSizeFormatAuto() {
+                    scope.launch {
+                        ctx.dataStore.edit {
+                            it[KEY_SIZE_INDEX] = sizeIndex
+                            it[KEY_FORMAT_PNG] = formatPng
+                            it[KEY_AUTO_DELETE] = autoDelete
+                        }
+                    }
+                }
+
+                // ====== CONVERT ======
+                fun startConvert() {
+                    val outUri = outputTreeUri
+                    val inUri = inputTreeUri
+
+                    if (inUri == null) {
+                        statusText = "ChÆ°a chá»n thÆ° má»¥c nháº­p."
+                        return
+                    }
+                    if (outUri == null) {
+                        statusText = "ChÆ°a chá»n thÆ° má»¥c xuáº¥t."
+                        return
+                    }
+                    if (selectedUris.isEmpty()) {
+                        statusText = "ChÆ°a chá»n áº£nh nÃ o."
+                        return
+                    }
+
+                    if (!hasPersistedPermission(ctx, inUri, wantWrite = true)) {
+                        statusText = "Máº¥t quyá»n thÆ° má»¥c nháº­p. Báº¥m Äá»•i Ä‘á»ƒ cáº¥p láº¡i."
+                        return
+                    }
+                    if (!hasPersistedPermission(ctx, outUri, wantWrite = true)) {
+                        statusText = "Máº¥t quyá»n thÆ° má»¥c xuáº¥t. Báº¥m chá»n láº¡i."
+                        return
+                    }
+
+                    savePrefsSizeFormatAuto()
+
+                    scope.launch {
+                        isConverting = true
+                        statusText = "Äang chuyá»ƒn Ä‘á»•i..."
+                        progressCur = 0
+                        progressTotal = selectedUris.size
+
+                        val (targetW, targetH) = sizes[sizeIndex.coerceIn(0, sizes.lastIndex)]
+                        val outFolder = DocumentFile.fromTreeUri(ctx, outUri)
+
+                        if (outFolder == null) {
+                            statusText = "KhÃ´ng má»Ÿ Ä‘Æ°á»£c thÆ° má»¥c xuáº¥t."
+                            isConverting = false
+                            return@launch
+                        }
+
+                        val ok = withContext(Dispatchers.IO) {
+                            convertBatch(
+                                ctx = ctx,
+                                inputUris = selectedUris.toList(),
+                                outFolder = outFolder,
+                                targetW = targetW,
+                                targetH = targetH,
+                                png = formatPng
+                            ) { done, total ->
+                                // update progress from IO thread -> post to main
+                                // (safe via scope on main)
+                                scope.launch {
+                                    progressCur = done
+                                    progressTotal = total
+                                }
+                            }
+                        }
+
+                        isConverting = false
+
+                        if (!ok) {
+                            statusText = "CÃ³ lá»—i trong quÃ¡ trÃ¬nh convert."
+                            return@launch
+                        }
+
+                        statusText = "Convert thÃ nh cÃ´ng (${progressCur}/${progressTotal})."
+
+                        // ===== AUTO DELETE INPUT FOLDER CONTENT AFTER 30s =====
+                        if (autoDelete) {
+                            deleteJobRunning = true
+                            deleteCountdown = 30
+                            while (deleteCountdown > 0) {
+                                if (!autoDelete) {
+                                    statusText = "ÄÃ£ huá»· tá»± xoÃ¡ (báº¡n gáº¡t táº¯t)."
+                                    deleteJobRunning = false
+                                    deleteCountdown = 0
+                                    return@launch
+                                }
+                                statusText = "ThÃ nh cÃ´ng. Sáº½ xoÃ¡ thÆ° má»¥c nháº­p sau ${deleteCountdown}s..."
+                                delay(1000)
+                                deleteCountdown -= 1
+                            }
+
+                            if (autoDelete) {
+                                val deleted = withContext(Dispatchers.IO) {
+                                    deleteAllChildrenInTree(ctx, inUri)
+                                }
+                                statusText = if (deleted)
+                                    "ÄÃ£ xoÃ¡ sáº¡ch thÆ° má»¥c nháº­p (30s sau thÃ nh cÃ´ng)."
+                                else
+                                    "KhÃ´ng xoÃ¡ Ä‘Æ°á»£c thÆ° má»¥c nháº­p (thiáº¿u quyá»n/ROM cháº·n)."
+
+                                // refresh preview (and keep it empty if folder was deleted)
+                                reloadPreview()
+                            }
+                            deleteJobRunning = false
+                        }
+                    }
+                }
+
+                PickerScreen(
+                    // INPUT
+                    inputLabel = inputLabel(),
+                    onReloadInput = { reloadPreview() },     // âœ… NO picker
+                    onPickInputFolder = { pickInputFolder.launch(null) }, // only when user wants to change
+                    onClearPreview = { clearPreviewOnlyInApp() },
+
+                    // Preview data
+                    allUris = allUris,
+                    selectedUris = selectedUris,
+                    onToggleSelect = { toggleSelect(it) },
+                    onRemoveOne = { removeOneFromPreview(it) },
+                    onSelectAll = { selectAll() },
+                    onDeselectAll = { deselectAll() },
+
+                    // Size + Format
+                    sizeLabel = currentSizeLabel(),
+                    onPickSize = {
+                        sizeIndex = (sizeIndex + 1) % sizes.size
+                        savePrefsSizeFormatAuto()
+                    },
+                    formatLabel = currentFormatLabel(),
+                    onToggleFormat = {
+                        formatPng = !formatPng
+                        savePrefsSizeFormatAuto()
+                    },
+
+                    // OUTPUT
+                    outputLabel = outputLabel(),
+                    onPickOutputFolder = { pickOutputFolder.launch(null) },
+
+                    // Convert
+                    onConvert = { startConvert() },
+                    isConverting = isConverting,
+                    progressCur = progressCur,
+                    progressTotal = progressTotal,
+                    statusText = statusText,
+
+                    // Auto delete switch
+                    autoDeleteInputOnSuccess = autoDelete,
+                    onToggleAutoDelete = {
+                        autoDelete = it
+                        savePrefsSizeFormatAuto()
+                    },
+                    deleteCountdown = deleteCountdown,
+                    deleteJobRunning = deleteJobRunning
+                )
+            }
+        }
+    }
+}
+
+// ===================== HELPERS =====================
+
+private fun persistTreePermission(ctx: Context, uri: Uri, readWrite: Boolean) {
+    val flags = if (readWrite) {
+        Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION
+    } else {
+        Intent.FLAG_GRANT_READ_URI_PERMISSION
+    }
+    try {
+        ctx.contentResolver.takePersistableUriPermission(uri, flags)
+    } catch (_: SecurityException) {
+        // ignore
+    }
+}
+
+private fun hasPersistedPermission(ctx: Context, uri: Uri, wantWrite: Boolean): Boolean {
+    val list = ctx.contentResolver.persistedUriPermissions
+    return list.any {
+        it.uri == uri &&
+                it.isReadPermission &&
+                (!wantWrite || it.isWritePermission)
+    }
+}
+
+private suspend fun listImagesFromTree(ctx: Context, treeUri: Uri): List<Uri> = withContext(Dispatchers.IO) {
+    val folder = DocumentFile.fromTreeUri(ctx, treeUri) ?: return@withContext emptyList()
+    folder.listFiles()
+        .filter { it.isFile }
+        .filter {
+            val t = it.type ?: ""
+            t.startsWith("image/")
+        }
+        .map { it.uri }
+}
+
+private fun timestampForName(): String {
+    val sdf = SimpleDateFormat("yyyyMMdd-HHmmss-SSS", Locale.US)
+    return sdf.format(Date())
+}
+
+private suspend fun convertBatch(
+    ctx: Context,
+    inputUris: List<Uri>,
+    outFolder: DocumentFile,
+    targetW: Int,
+    targetH: Int,
+    png: Boolean,
+    onProgress: (done: Int, total: Int) -> Unit
+): Boolean = withContext(Dispatchers.IO) {
+
+    val total = inputUris.size
+    val ext = if (png) "png" else "jpg"
+    val mime = if (png) "image/png" else "image/jpeg"
+    val quality = if (png) 100 else 92
+
+    val baseTs = timestampForName() // one base for the batch
+
+    inputUris.forEachIndexed { idx, uri ->
+        try {
+            onProgress(idx, total)
+
+            val original = ctx.contentResolver.openInputStream(uri)?.use { ins ->
+                BitmapFactory.decodeStream(ins)
+            } ?: return@withContext false
+
+            // Fit width
+            val newW = targetW
+            val newH = (original.height * (newW.toDouble() / original.width.toDouble())).toInt().coerceAtLeast(1)
+            val scaled = Bitmap.createScaledBitmap(original, newW, newH, true)
+
+            // Create output bitmap targetW x targetH
+            val outBmp = Bitmap.createBitmap(targetW, targetH, Bitmap.Config.ARGB_8888)
+            val canvas = Canvas(outBmp)
+            canvas.drawColor(Color.WHITE)
+
+            if (newH >= targetH) {
+                // Crop center vertically
+                val y = (newH - targetH) / 2
+                val cropped = Bitmap.createBitmap(scaled, 0, y, targetW, targetH)
+                canvas.drawBitmap(cropped, 0f, 0f, null)
+                cropped.recycle()
+            } else {
+                // Center with white top/bottom
+                val top = (targetH - newH) / 2f
+                canvas.drawBitmap(scaled, 0f, top, null)
+            }
+
+            // Unique name: CV-TS-001.ext
+            val fileName = "CV-$baseTs-${String.format(Locale.US, "%03d", idx + 1)}.$ext"
+            val outFile = outFolder.createFile(mime, fileName) ?: run {
+                original.recycle()
+                scaled.recycle()
+                outBmp.recycle()
+                return@withContext false
+            }
+
+            ctx.contentResolver.openOutputStream(outFile.uri)?.use { os ->
+                val fmt = if (png) Bitmap.CompressFormat.PNG else Bitmap.CompressFormat.JPEG
+                outBmp.compress(fmt, quality, os)
+            } ?: run {
+                original.recycle()
+                scaled.recycle()
+                outBmp.recycle()
+                return@withContext false
+            }
+
+            original.recycle()
+            scaled.recycle()
+            outBmp.recycle()
+        } catch (_: Exception) {
+            return@withContext false
+        }
+    }
+
+    onProgress(total, total)
+    true
+}
+
+private fun deleteAllChildrenInTree(ctx: Context, treeUri: Uri): Boolean {
+    return try {
+        val folder = DocumentFile.fromTreeUri(ctx, treeUri) ?: return false
+        var ok = true
+        for (child in folder.listFiles()) {
+            ok = ok && child.delete()
+        }
+        ok
+    } catch (_: Exception) {
+        false
+    }
+}
+
+--- FILE: \app\src\test\java\com\example\imagebatchconverter\ExampleUnitTest.kt ---
+package com.example.imagebatchconverter
+
+import org.junit.Test
+
+import org.junit.Assert.*
+
+/**
+ * Example local unit test, which will execute on the development machine (host).
+ *
+ * See [testing documentation](http://d.android.com/tools/testing).
+ */
+class ExampleUnitTest {
+    @Test
+    fun addition_isCorrect() {
+        assertEquals(4, 2 + 2)
+    }
+}
